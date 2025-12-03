@@ -12,9 +12,10 @@ export const minikitConfig = {
   accountAssociation: {
     header:
       "eyJmaWQiOjYxNjIsInR5cGUiOiJhdXRoIiwia2V5IjoiMHg1MmE0NTdCZGU1NGZERWFGNzIxOTlBQTZhNjJENUMwMjdiQzhDYmQ4In0",
-    payload: "eyJkb21haW4iOiI4MDIxLWd1ZXN0Ym9vay1hbHQudmVyY2VsLmFwcCJ9",
+    payload:
+      "eyJkb21haW4iOiI4MDIxLWd1ZXN0Ym9vay1ub24tcmVnaXN0ZXJlZC52ZXJjZWwuYXBwIn0",
     signature:
-      "Vygb/PmWN6d4RPYF0b1IVtd5njKQVIhsWe/Mlfr215xUHqoXbmz4vBJI8byq0u25fNH4SxmWN96inEeLdlDs5Rs=",
+      "0kfjJgdnAp6hJOoB5axEs2MdaqTJG5s6ebmmCW0xl/k5yjjMBysdJ3he1jgz4N5hT04AGtCL80HTDXu0L844KBw=",
   },
   baseBuilder: {
     ownerAddress: "0x30526DC5cd1Ea3a687A1284D07A789d94a4B13d5",
